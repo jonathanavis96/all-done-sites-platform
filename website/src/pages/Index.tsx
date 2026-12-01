@@ -67,6 +67,11 @@ import jincomCard360 from "@/assets/portfolio/jincom-card-360.webp";
 import jincomCard720 from "@/assets/portfolio/jincom-card-720.webp";
 import baiegoetersCard360 from "@/assets/portfolio/baiegoeters-card-360.webp";
 import baiegoetersCard720 from "@/assets/portfolio/baiegoeters-card-720.webp";
+// Full-page snapshots for the sites that refuse to load in a frame: the preview
+// modal shows these (scrollable) instead of an iframe. Only fetched on open.
+import jincomFull from "@/assets/portfolio/jincom-full.webp";
+import baiegoetersFull from "@/assets/portfolio/baiegoeters-full.webp";
+import jacquichowlesFull from "@/assets/portfolio/jacquichowles-full.webp";
 
 // Three macOS-style traffic-light dots used in browser chrome bars.
 const Lights = () => (
@@ -90,8 +95,8 @@ type Project = {
   status: "live" | "soon";
   label: string;
   delay: string;
-  /** The site refuses to load in a frame, so it opens in a new tab instead of the preview. */
-  noFrame?: boolean;
+  /** The site refuses to load in a frame, so the preview shows this full-page snapshot instead. */
+  shot?: string;
 };
 
 const PROJECTS: Project[] = [
@@ -99,10 +104,10 @@ const PROJECTS: Project[] = [
   { img: { src: pcquantiCard720, srcSet: `${pcquantiCard360} 360w, ${pcquantiCard720} 720w` }, url: "https://pcquanti.co.za", host: "pcquanti.co.za", name: "PC Quanti", status: "live", label: "Live", delay: ".1s" },
   { img: { src: aifocusCard720, srcSet: `${aifocusCard360} 360w, ${aifocusCard720} 720w` }, url: "https://aifocus.work", host: "aifocus.work", name: "AI Focus", status: "live", label: "Live", delay: ".15s" },
   { img: { src: deenesocialCard720, srcSet: `${deenesocialCard360} 360w, ${deenesocialCard720} 720w` }, url: "https://deenesocial.com", host: "deenesocial.com", name: "Deene Social", status: "live", label: "Live", delay: ".2s" },
-  { img: { src: jacquichowlesCard720, srcSet: `${jacquichowlesCard360} 360w, ${jacquichowlesCard720} 720w` }, url: "https://jacquichowles.com", host: "jacquichowles.com", name: "Jacqui Chowles", status: "live", label: "Live", delay: ".25s", noFrame: true },
+  { img: { src: jacquichowlesCard720, srcSet: `${jacquichowlesCard360} 360w, ${jacquichowlesCard720} 720w` }, url: "https://jacquichowles.com", host: "jacquichowles.com", name: "Jacqui Chowles", status: "live", label: "Live", delay: ".25s", shot: jacquichowlesFull },
   { img: { src: reachrightCard720, srcSet: `${reachrightCard360} 360w, ${reachrightCard720} 720w` }, url: "https://reachrightmarketing.com", host: "reachrightmarketing.com", name: "ReachRight", status: "live", label: "Live", delay: ".3s" },
-  { img: { src: jincomCard720, srcSet: `${jincomCard360} 360w, ${jincomCard720} 720w` }, url: "https://www.jincom.com", host: "jincom.com", name: "Jincom", status: "live", label: "Live", delay: ".35s", noFrame: true },
-  { img: { src: baiegoetersCard720, srcSet: `${baiegoetersCard360} 360w, ${baiegoetersCard720} 720w` }, url: "https://www.baiegoeters.co.za", host: "baiegoeters.co.za", name: "Baie Goeters", status: "live", label: "Live", delay: ".4s", noFrame: true },
+  { img: { src: jincomCard720, srcSet: `${jincomCard360} 360w, ${jincomCard720} 720w` }, url: "https://www.jincom.com", host: "jincom.com", name: "Jincom", status: "live", label: "Live", delay: ".35s", shot: jincomFull },
+  { img: { src: baiegoetersCard720, srcSet: `${baiegoetersCard360} 360w, ${baiegoetersCard720} 720w` }, url: "https://www.baiegoeters.co.za", host: "baiegoeters.co.za", name: "Baie Goeters", status: "live", label: "Live", delay: ".4s", shot: baiegoetersFull },
 ];
 
 const FAQS: { q: string; a: string }[] = [
@@ -388,9 +393,16 @@ export default function Index() {
     const vurl = root.querySelector<HTMLAnchorElement>("#vurl");
     const vopen = root.querySelector<HTMLAnchorElement>("#vopen");
     const vclose = root.querySelector<HTMLButtonElement>("#vclose");
-    const openSite = (url: string) => {
-      if (!modal || !vframe || !vurl || !vopen) return;
-      vframe.src = url;
+    const vshot = root.querySelector<HTMLElement>("#vshot");
+    const vimg = root.querySelector<HTMLImageElement>("#vimg");
+    const openSite = (url: string, shot?: string | null) => {
+      if (!modal || !vframe || !vurl || !vopen || !vshot || !vimg) return;
+      // Sites that refuse framing get a scrollable full-page snapshot instead.
+      modal.classList.toggle("snap", !!shot);
+      if (shot) {
+        vimg.src = shot;
+        vshot.scrollTop = 0;
+      } else vframe.src = url;
       vurl.textContent = url;
       vurl.href = url;
       vopen.href = url;
@@ -401,6 +413,7 @@ export default function Index() {
       if (!modal || !vframe) return;
       modal.classList.remove("show");
       vframe.src = "";
+      if (vimg) vimg.removeAttribute("src");
       document.body.style.overflow = "";
     };
     root.querySelectorAll<HTMLElement>("[data-url]").forEach((c) => {
@@ -408,8 +421,7 @@ export default function Index() {
         if ((ev.target as HTMLElement).closest("a")) return;
         const url = c.getAttribute("data-url");
         if (!url) return;
-        if (c.hasAttribute("data-noframe")) window.open(url, "_blank", "noopener,noreferrer");
-        else openSite(url);
+        openSite(url, c.getAttribute("data-shot"));
       };
       c.addEventListener("click", onClick);
       cleanups.push(() => c.removeEventListener("click", onClick));
@@ -699,7 +711,7 @@ export default function Index() {
 
           <div className="pf">
             {PROJECTS.map((p) => (
-              <div className="card reveal-fade tilt" data-url={p.url} data-noframe={p.noFrame ? "" : undefined} style={{ transitionDelay: p.delay }} key={p.name}>
+              <div className="card reveal-fade tilt" data-url={p.url} data-shot={p.shot} style={{ transitionDelay: p.delay }} key={p.name}>
                 <div className="cbar">
                   <Lights />
                   <span className="u">{p.host}</span>
@@ -873,10 +885,14 @@ export default function Index() {
             <span className="d" style={{ background: "#febc2e" }} />
             <span className="d" style={{ background: "#28c840" }} />
             <a className="vurl" id="vurl" href="#" target="_blank" rel="noopener noreferrer">&nbsp;</a>
+            <span className="vsnap">Snapshot</span>
             <a className="vbtn solid" id="vopen" href="#" target="_blank" rel="noopener noreferrer">Open live ↗</a>
             <button className="vbtn" id="vclose" type="button">Close ✕</button>
           </div>
           <iframe id="vframe" title="Live site preview" />
+          <div className="vshot" id="vshot">
+            <img id="vimg" alt="Full-page snapshot of the site" />
+          </div>
         </div>
       </div>
 
