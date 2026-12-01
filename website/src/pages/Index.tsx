@@ -63,6 +63,10 @@ import jacquichowlesCard360 from "@/assets/portfolio/jacquichowles-card-360.webp
 import jacquichowlesCard720 from "@/assets/portfolio/jacquichowles-card-720.webp";
 import baobabwinesCard360 from "@/assets/portfolio/baobabwines-card-360.webp";
 import baobabwinesCard720 from "@/assets/portfolio/baobabwines-card-720.webp";
+import jincomCard360 from "@/assets/portfolio/jincom-card-360.webp";
+import jincomCard720 from "@/assets/portfolio/jincom-card-720.webp";
+import baiegoetersCard360 from "@/assets/portfolio/baiegoeters-card-360.webp";
+import baiegoetersCard720 from "@/assets/portfolio/baiegoeters-card-720.webp";
 
 // Three macOS-style traffic-light dots used in browser chrome bars.
 const Lights = () => (
@@ -97,6 +101,8 @@ const PROJECTS: Project[] = [
   { img: { src: deenesocialCard720, srcSet: `${deenesocialCard360} 360w, ${deenesocialCard720} 720w` }, url: "https://deenesocial.com", host: "deenesocial.com", name: "Deene Social", status: "live", label: "Live", delay: ".2s" },
   { img: { src: jacquichowlesCard720, srcSet: `${jacquichowlesCard360} 360w, ${jacquichowlesCard720} 720w` }, url: "https://jacquichowles.com", host: "jacquichowles.com", name: "Jacqui Chowles", status: "live", label: "Live", delay: ".25s", noFrame: true },
   { img: { src: reachrightCard720, srcSet: `${reachrightCard360} 360w, ${reachrightCard720} 720w` }, url: "https://reachrightmarketing.com", host: "reachrightmarketing.com", name: "ReachRight", status: "live", label: "Live", delay: ".3s" },
+  { img: { src: jincomCard720, srcSet: `${jincomCard360} 360w, ${jincomCard720} 720w` }, url: "https://www.jincom.com", host: "jincom.com", name: "Jincom", status: "live", label: "Live", delay: ".35s", noFrame: true },
+  { img: { src: baiegoetersCard720, srcSet: `${baiegoetersCard360} 360w, ${baiegoetersCard720} 720w` }, url: "https://www.baiegoeters.co.za", host: "baiegoeters.co.za", name: "Baie Goeters", status: "live", label: "Live", delay: ".4s", noFrame: true },
 ];
 
 const FAQS: { q: string; a: string }[] = [
@@ -720,7 +726,7 @@ export default function Index() {
           <div className="marq">
             <div className="track">
               {[0, 1].map((dup) =>
-                ["Baobab Wines", "RankSentinel", "PC Quanti", "AI Focus", "Deene Social", "Jacqui Chowles", "ReachRight"].map((n) => (
+                ["Baobab Wines", "RankSentinel", "PC Quanti", "AI Focus", "Deene Social", "Jacqui Chowles", "ReachRight", "Jincom", "Baie Goeters"].map((n) => (
                   <span key={`${dup}-${n}`}>{n}</span>
                 ))
               )}
