@@ -286,6 +286,12 @@ html { scroll-behavior: smooth; }
 .adsx .vtop .vbtn { font-family: var(--ads-disp); font-weight: 600; font-size: 12.5px; padding: 8px 13px; border-radius: 9px; border: 1px solid var(--ads-line); background: #fff; color: var(--ads-tx); cursor: pointer; text-decoration: none; }
 .adsx .vtop .vbtn.solid { background: var(--ads-acg); color: #fff; border: none; }
 .adsx .vbox iframe { flex: 1; width: 100%; border: 0; background: #fff; }
+.adsx .vshot { display: none; flex: 1; overflow-y: auto; background: #fff; }
+.adsx .vshot img { display: block; width: 100%; height: auto; }
+.adsx .vtop .vsnap { display: none; font-family: var(--ads-mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--ads-mut); }
+.adsx .vmodal.snap iframe { display: none; }
+.adsx .vmodal.snap .vshot { display: block; }
+.adsx .vmodal.snap .vtop .vsnap { display: inline; }
 .adsx #how { background-color: #F1F6FB; }
 
 /* ---- region/currency selector ---- */
