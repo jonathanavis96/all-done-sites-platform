@@ -1,8 +1,8 @@
 {
  "account_feeds": {
   "a1": {
-   "feed_at": "2026-12-05T21:17:22.847805+00:00",
-   "newest_step_end": "2026-12-05T18:52:18+00:00",
+   "feed_at": "2026-12-06T18:17:31.396549+00:00",
+   "newest_step_end": "2026-12-05T22:45:31+00:00",
    "newest_stretch_end": "2026-10-30T04:16:47+00:00",
    "state": "fresh"
   },
@@ -230,8 +230,8 @@
   "max20": {
    "contributors": 0,
    "evidence": {
-    "as_of": "2026-12-06T18:00:05+00:00",
-    "current_since": "2026-11-06T18:00:05+00:00",
+    "as_of": "2026-12-06T18:30:05+00:00",
+    "current_since": "2026-11-06T18:30:05+00:00",
     "freshest_sample_at": null,
     "ignored_invalid_time_samples": 0,
     "ignored_old_samples": 3,
@@ -262,8 +262,8 @@
   "max5": {
    "contributors": 0,
    "evidence": {
-    "as_of": "2026-12-06T18:00:05+00:00",
-    "current_since": "2026-11-06T18:00:05+00:00",
+    "as_of": "2026-12-06T18:30:05+00:00",
+    "current_since": "2026-11-06T18:30:05+00:00",
     "freshest_sample_at": null,
     "ignored_invalid_time_samples": 0,
     "ignored_old_samples": 1,
@@ -295,8 +295,8 @@
   "pro": {
    "contributors": 0,
    "evidence": {
-    "as_of": "2026-12-06T18:00:05+00:00",
-    "current_since": "2026-11-06T18:00:05+00:00",
+    "as_of": "2026-12-06T18:30:05+00:00",
+    "current_since": "2026-11-06T18:30:05+00:00",
     "freshest_sample_at": null,
     "ignored_invalid_time_samples": 0,
     "ignored_old_samples": 1,
@@ -324,7 +324,7 @@
     "with_complete_week": 0
    }
   },
-  "updated_at": "2026-12-06T18:00:05+00:00"
+  "updated_at": "2026-12-06T18:30:05+00:00"
  },
  "credits": {
   "as_of": "2026-10-30T10:49:15+00:00",
@@ -2917,68 +2917,27 @@
    "used_in_pricing": "the Opus anchor, and the cache-read weight; every other per-model figure the page states divides by a measured rate (docs/findings-2026-09-20-measured-rates.md)"
   },
   "sessions": {
-   "claude-opus-4-8": {
-    "cache_normalised": true,
-    "credits_per_token_at_split": 0.02566667,
-    "credits_per_token_at_split_interval": null,
-    "derivation": "credits",
-    "median_session_tokens": 37173,
-    "per_week": {
-     "interval": [
-      131857.0,
-      246028.1
-     ],
-     "status": null,
-     "value": 185465.0
-    },
-    "per_window": {
-     "interval": [
-      31544.7,
-      58858.4
-     ],
-     "status": null,
-     "value": 44369.6
-    },
-    "rate_source": "reference",
-    "split": {
-     "cache_read": 0.9764,
-     "cache_write": 0.02,
-     "input": 0.0,
-     "output": 0.0037
-    },
-    "split_source": "history/passive.json `split`, the watched accounts' own token-class shares",
-    "status": null,
-    "tokens_per_window_at_split": {
-     "interval": [
-      1172612571,
-      2187943130
-     ],
-     "status": null,
-     "value": 1649351961
-    },
-    "windows_per_week": 4.18
-   },
    "claude-opus-5-5": {
     "cache_normalised": true,
     "credits_per_token_at_split": 0.02053333,
     "credits_per_token_at_split_interval": null,
     "derivation": "credits",
-    "median_session_tokens": 1860564,
+    "median_session_tokens": 4091192,
     "per_week": {
      "interval": [
-      3293.0,
-      6144.4
+      1497.6,
+      2794.3
      ],
      "status": null,
-     "value": 4631.9
+     "value": 2106.4
     },
     "per_window": {
      "interval": [
-      787.8,
-      1469.9
+      358.3,
+      668.5
      ],
      "status": null,
-     "value": 1108.1
+     "value": 503.9
     },
     "rate_source": "list_price_until_separable",
     "split": {
@@ -3428,22 +3387,22 @@
       "n_weekly_days": 12,
       "n_window": 46,
       "n_wpw": 0,
-      "per_week": 3477906089,
+      "per_week": 3489459081,
       "per_week_interval": [
        2417122560,
-       4056163602
+       4059192396
       ],
       "provisional": false,
       "raw_windows_per_week_meters": null,
-      "seven_day_points": 112.0,
+      "seven_day_points": 114.0,
       "until": null,
-      "weekly_credits_per_pct": 1401757,
+      "weekly_credits_per_pct": 1406413,
       "weekly_credits_per_pct_interval": [
        974212,
-       1634821
+       1636042
       ],
       "window": 1152828224,
-      "windows_per_week": 3.0168,
+      "windows_per_week": 3.0269,
       "windows_per_week_meters": null,
       "windows_per_week_source": "weekly_over_window"
      }
@@ -4241,61 +4200,61 @@
    "per_week": {
     "all": {
      "interval": [
-      2929815775,
-      3514113042
+      2933531925,
+      3515861114
      ],
      "status": null,
-     "value": 3260088642
+     "value": 3263174339
     },
     "per_family": {
      "fable": {
       "all": {
        "interval": [
-        898404379,
-        1523476216
+        899543906,
+        1524234059
        ],
        "status": null,
-       "value": 1072255210
+       "value": 1073270107
       }
      },
      "haiku": {
       "all": {
        "interval": [
-        14649078875,
-        17570565210
+        14667659625,
+        17579305570
        ],
        "status": null,
-       "value": 16300443210
+       "value": 16315871695
       }
      },
      "opus": {
       "all": {
        "interval": [
-        2929815775,
-        3514113042
+        2933531925,
+        3515861114
        ],
        "status": null,
-       "value": 3260088642
+       "value": 3263174339
       }
      },
      "opus-5-5": {
       "all": {
        "interval": [
-        3891528583,
-        4667621585
+        3896464560,
+        4669943462
        ],
        "status": null,
-       "value": 4330213608
+       "value": 4334312186
       }
      },
      "sonnet": {
       "all": {
        "interval": [
-        5145434033,
-        7985938634
+        5151960451,
+        7989911186
        ],
        "status": null,
-       "value": 6506544284
+       "value": 6512702774
       }
      }
     },
@@ -4303,11 +4262,11 @@
     "status": null,
     "windows_per_week": {
      "interval": [
-      1.9102,
-      8.3314
+      1.9126,
+      8.3356
      ],
      "source": "per_week_regimes, newest regime (weekly_over_window)",
-     "value": 3.1739
+     "value": 3.1769
     },
     "windows_per_week_provisional": false
    },
@@ -4315,8 +4274,8 @@
     {
      "from": null,
      "interval": [
-      3196578374,
-      3585444416
+      3199603959,
+      3588838065
      ],
      "n_weekly_days": 36,
      "n_windows_per_week": 143,
@@ -4327,13 +4286,13 @@
      "raw_windows_per_week_pooled": 6.471,
      "seven_day_points": 501.0,
      "until": "2026-09-14T09:00:00+00:00",
-     "value": 3394208235,
+     "value": 3397420878,
      "week_bridge": {
       "at": [
        "2026-09-14T09:00:00+00:00"
       ],
       "direct_value": 3197832033,
-      "factor": 1.061409
+      "factor": 1.062414
      },
      "weekly_accounts": [
       "a1",
@@ -4347,17 +4306,17 @@
       1361491
      ],
      "window": 723628355,
-     "windows_per_week": 4.2421,
+     "windows_per_week": 4.2461,
      "windows_per_week_bridge": {
       "at": [
        "2026-09-14T09:00:00+00:00"
       ],
       "direct_value": 4.4192,
-      "factor": 0.959928
+      "factor": 0.960834
      },
      "windows_per_week_interval": [
-      2.899,
-      5.378
+      2.9017,
+      5.3831
      ],
      "windows_per_week_meters": 4.8466,
      "windows_per_week_pooled": 5.9733,
@@ -4371,8 +4330,8 @@
     {
      "from": "2026-09-14T09:00:00+00:00",
      "interval": [
-      3196578374,
-      3585444416
+      3199603958,
+      3588838065
      ],
      "n_weekly_days": 36,
      "n_windows_per_week": 88,
@@ -4383,13 +4342,13 @@
      "raw_windows_per_week_pooled": 5.0,
      "seven_day_points": 501.0,
      "until": "2026-09-23T13:00:00+00:00",
-     "value": 3394208235,
+     "value": 3397420878,
      "week_bridge": {
       "at": [
        "2026-09-23T13:00:00+00:00"
       ],
       "direct_value": 3197832033,
-      "factor": 1.061409
+      "factor": 1.062414
      },
      "weekly_accounts": [
       "a1",
@@ -4403,17 +4362,17 @@
       1361491
      ],
      "window": 723628355,
-     "windows_per_week": 3.4955,
+     "windows_per_week": 3.4988,
      "windows_per_week_bridge": {
       "at": [
        "2026-09-23T13:00:00+00:00"
       ],
       "direct_value": 4.4192,
-      "factor": 0.79098
+      "factor": 0.791727
      },
      "windows_per_week_interval": [
-      2.3888,
-      4.4315
+      2.391,
+      4.4357
      ],
      "windows_per_week_meters": 4.8466,
      "windows_per_week_pooled": 4.7022,
@@ -4427,8 +4386,8 @@
     {
      "from": "2026-09-23T13:00:00+00:00",
      "interval": [
-      3860890130,
-      4538250865
+      3864544490,
+      4542546352
      ],
      "n_weekly_days": 130,
      "n_windows_per_week": 165,
@@ -4439,13 +4398,13 @@
      "raw_windows_per_week_pooled": 5.5828,
      "seven_day_points": 1109.0,
      "until": "2026-10-09T16:00:00+00:00",
-     "value": 4157905088,
+     "value": 4161840575,
      "week_bridge": {
       "at": [
        "2026-10-09T16:00:00+00:00"
       ],
       "direct_value": 4452024534,
-      "factor": 0.933936
+      "factor": 0.93482
      },
      "weekly_accounts": [
       "a1",
@@ -4459,17 +4418,17 @@
       1958512
      ],
      "window": 873419424,
-     "windows_per_week": 3.4955,
+     "windows_per_week": 3.4988,
      "windows_per_week_bridge": {
       "at": [
        "2026-10-09T16:00:00+00:00"
       ],
       "direct_value": 5.0972,
-      "factor": 0.685766
+      "factor": 0.686414
      },
      "windows_per_week_interval": [
-      1.6874,
-      6.2045
+      1.689,
+      6.2104
      ],
      "windows_per_week_meters": 4.2256,
      "windows_per_week_pooled": 4.5939,
@@ -4483,8 +4442,8 @@
     {
      "from": "2026-10-09T16:00:00+00:00",
      "interval": [
-      3860890130,
-      4538250865
+      3864544490,
+      4542546352
      ],
      "n_weekly_days": 130,
      "n_windows_per_week": 255,
@@ -4495,13 +4454,13 @@
      "raw_windows_per_week_pooled": 4.7423,
      "seven_day_points": 1109.0,
      "until": "2026-11-10T17:00:00+00:00",
-     "value": 4157905088,
+     "value": 4161840575,
      "week_bridge": {
       "at": [
        "2026-11-10T17:00:00+00:00"
       ],
       "direct_value": 4452024534,
-      "factor": 0.933936
+      "factor": 0.93482
      },
      "weekly_accounts": [
       "a1",
@@ -4515,17 +4474,17 @@
       1958512
      ],
      "window": 1027141243,
-     "windows_per_week": 3.1739,
+     "windows_per_week": 3.1769,
      "windows_per_week_bridge": {
       "at": [
        "2026-11-10T17:00:00+00:00"
       ],
       "direct_value": 4.3344,
-      "factor": 0.732258
+      "factor": 0.73295
      },
      "windows_per_week_interval": [
-      1.9737,
-      8.4361
+      1.9755,
+      8.444
      ],
      "windows_per_week_meters": 4.2256,
      "windows_per_week_pooled": 4.1521,
@@ -4539,8 +4498,8 @@
     {
      "from": "2026-11-10T17:00:00+00:00",
      "interval": [
-      1315392406,
-      3341490308
+      1316637435,
+      3344653052
      ],
      "n_weekly_days": 21,
      "n_windows_per_week": 0,
@@ -4551,13 +4510,13 @@
      "raw_windows_per_week_pooled": null,
      "seven_day_points": 181.0,
      "until": "2026-11-16T16:00:00+00:00",
-     "value": 2024899778,
+     "value": 2026816360,
      "week_bridge": {
       "at": [
        "2026-11-16T16:00:00+00:00"
       ],
       "direct_value": 1359231522,
-      "factor": 1.489739
+      "factor": 1.491149
      },
      "weekly_accounts": [
       "a1",
@@ -4571,17 +4530,17 @@
       904034
      ],
      "window": 1027141243,
-     "windows_per_week": 3.1739,
+     "windows_per_week": 3.1769,
      "windows_per_week_bridge": {
       "at": [
        "2026-11-16T16:00:00+00:00"
       ],
       "direct_value": 1.3233,
-      "factor": 2.398474
+      "factor": 2.400741
      },
      "windows_per_week_interval": [
-      1.3808,
-      12.7546
+      1.3821,
+      12.7667
      ],
      "windows_per_week_meters": null,
      "windows_per_week_pooled": null,
@@ -4592,8 +4551,8 @@
     {
      "from": "2026-11-16T16:00:00+00:00",
      "interval": [
-      2929815775,
-      3514113042
+      2933531925,
+      3515861114
      ],
      "n_weekly_days": 35,
      "n_windows_per_week": 0,
@@ -4602,25 +4561,25 @@
      "provisional": true,
      "raw_windows_per_week_meters": null,
      "raw_windows_per_week_pooled": null,
-     "seven_day_points": 566.0,
+     "seven_day_points": 568.0,
      "until": null,
-     "value": 3260088642,
+     "value": 3263174339,
      "weekly_accounts": [
       "a1",
       "a2",
       "a3",
       "a4"
      ],
-     "weekly_credits_per_pct": 1313966,
+     "weekly_credits_per_pct": 1315210,
      "weekly_credits_per_pct_interval": [
-      1180851,
-      1416350
+      1182349,
+      1417054
      ],
      "window": 1027141243,
-     "windows_per_week": 3.1739,
+     "windows_per_week": 3.1769,
      "windows_per_week_interval": [
-      1.9102,
-      8.3314
+      1.9126,
+      8.3356
      ],
      "windows_per_week_meters": null,
      "windows_per_week_pooled": null,
@@ -11493,7 +11452,7 @@
    }
   ]
  },
- "generated_at": "2026-12-06T18:00:07.291978+00:00",
+ "generated_at": "2026-12-06T18:32:35.554026+00:00",
  "headline": {
   "at": "2026-11-16T16:00:00+00:00",
   "change_pct": 61.0,
@@ -25301,7 +25260,7 @@
   }
  },
  "passive_account_count": 1,
- "passive_generated_at": "2026-12-05T21:17:22.710298+00:00",
+ "passive_generated_at": "2026-12-06T18:17:31.247909+00:00",
  "plan_measured": "max20",
  "plan_ratios": {
   "max20": 1.0,
@@ -26368,15 +26327,14 @@
  },
  "schema_version": 2,
  "session_tokens": {
-  "claude-opus-4-8": 37173,
-  "claude-opus-5-5": 1860564,
+  "claude-opus-5-5": 4091192,
   "claude-sonnet-4-6": 262813
  },
  "speed": {
   "accounts": {
    "a1": {
     "first_day": "2026-08-20",
-    "last_day": "2026-12-05"
+    "last_day": "2026-12-06"
    },
    "a2": {
     "first_day": "2026-08-23",
@@ -38235,16 +38193,16 @@
       {
        "day": "2026-12-05",
        "fast_session_requests": 0,
-       "n": 2437,
+       "n": 2807,
        "output_tokens_per_s": {
         "median": 100.9,
         "q1": 93.2,
-        "q3": 110.5
+        "q3": 110.7
        },
        "time_to_first_block_s": {
-        "median": 3.56,
-        "q1": 2.37,
-        "q3": 5.89
+        "median": 3.62,
+        "q1": 2.39,
+        "q3": 6.02
        }
       }
      ],
@@ -41650,16 +41608,16 @@
       {
        "day": "2026-12-05",
        "fast_session_requests": 0,
-       "n": 2437,
+       "n": 2807,
        "output_tokens_per_s": {
         "median": 100.9,
         "q1": 93.2,
-        "q3": 110.5
+        "q3": 110.7
        },
        "time_to_first_block_s": {
-        "median": 3.56,
-        "q1": 2.37,
-        "q3": 5.89
+        "median": 3.62,
+        "q1": 2.39,
+        "q3": 6.02
        }
       }
      ],
@@ -46116,16 +46074,16 @@
       {
        "day": "2026-12-05",
        "fast_session_requests": 0,
-       "n": 2437,
+       "n": 2807,
        "output_tokens_per_s": {
         "median": 100.9,
         "q1": 93.2,
-        "q3": 110.5
+        "q3": 110.7
        },
        "time_to_first_block_s": {
-        "median": 3.56,
-        "q1": 2.37,
-        "q3": 5.89
+        "median": 3.62,
+        "q1": 2.39,
+        "q3": 6.02
        }
       }
      ],
@@ -48238,16 +48196,16 @@
      {
       "day": "2026-12-05",
       "fast_session_requests": 0,
-      "n": 2437,
+      "n": 2807,
       "output_tokens_per_s": {
        "median": 100.9,
        "q1": 93.2,
-       "q3": 110.5
+       "q3": 110.7
       },
       "time_to_first_block_s": {
-       "median": 3.56,
-       "q1": 2.37,
-       "q3": 5.89
+       "median": 3.62,
+       "q1": 2.39,
+       "q3": 6.02
       }
      }
     ]
@@ -53581,16 +53539,16 @@
       {
        "day": "2026-12-05",
        "fast_session_requests": 0,
-       "n": 148,
+       "n": 208,
        "output_tokens_per_s": {
-        "median": 136.8,
-        "q1": 125.1,
-        "q3": 148.9
+        "median": 133.6,
+        "q1": 121.3,
+        "q3": 148.4
        },
        "time_to_first_block_s": {
-        "median": 3.52,
-        "q1": 1.43,
-        "q3": 6.76
+        "median": 2.69,
+        "q1": 1.45,
+        "q3": 5.88
        }
       }
      ],
@@ -55391,16 +55349,16 @@
       {
        "day": "2026-12-05",
        "fast_session_requests": 0,
-       "n": 148,
+       "n": 208,
        "output_tokens_per_s": {
-        "median": 136.8,
-        "q1": 125.1,
-        "q3": 148.9
+        "median": 133.6,
+        "q1": 121.3,
+        "q3": 148.4
        },
        "time_to_first_block_s": {
-        "median": 3.52,
-        "q1": 1.43,
-        "q3": 6.76
+        "median": 2.69,
+        "q1": 1.45,
+        "q3": 5.88
        }
       }
      ],
@@ -57734,16 +57692,16 @@
       {
        "day": "2026-12-05",
        "fast_session_requests": 0,
-       "n": 148,
+       "n": 208,
        "output_tokens_per_s": {
-        "median": 136.8,
-        "q1": 125.1,
-        "q3": 148.9
+        "median": 133.6,
+        "q1": 121.3,
+        "q3": 148.4
        },
        "time_to_first_block_s": {
-        "median": 3.52,
-        "q1": 1.43,
-        "q3": 6.76
+        "median": 2.69,
+        "q1": 1.45,
+        "q3": 5.88
        }
       }
      ],
@@ -59239,16 +59197,16 @@
      {
       "day": "2026-12-05",
       "fast_session_requests": 0,
-      "n": 148,
+      "n": 208,
       "output_tokens_per_s": {
-       "median": 136.8,
-       "q1": 125.1,
-       "q3": 148.9
+       "median": 133.6,
+       "q1": 121.3,
+       "q3": 148.4
       },
       "time_to_first_block_s": {
-       "median": 3.52,
-       "q1": 1.43,
-       "q3": 6.76
+       "median": 2.69,
+       "q1": 1.45,
+       "q3": 5.88
       }
      }
     ]
