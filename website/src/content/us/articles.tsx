@@ -141,6 +141,103 @@ export const articles: Article[] = [
       },
     ],
   },
+  {
+    slug: "web-design-agencies-near-me",
+    title: "Web Design Agencies Near Me",
+    metaTitle: "Web Design Agencies Near Me | All Done Sites",
+    description:
+      "Looking for a web design agency near you? Compare studios, firms and freelancers, see what moves a quote, and run the checks to do before you sign.",
+    summary:
+      "What local web design agencies, studios, firms and freelancers offer, how design differs from development, what affects a quote, and what to check before signing.",
+    category: "Getting started",
+    readMins: 8,
+    intro:
+      "Searching \"web design agency near me\" returns a long list and very little to separate one name from the next. This article is for South African small business owners who need to pick one. It explains what the different kinds of local provider do, which skills your project needs, what moves a quote up or down, and what to check before you commit.",
+    publishedAt: "2026-12-13",
+    updatedAt: "2026-12-13",
+    author: {
+      name: "Jonathan Avis",
+      url: "https://www.linkedin.com/in/jonathan-avis-0503a6201/",
+    },
+    blocks: [
+      { h2: "The short answer: how to find the best web design agency near you" },
+      { p: "The best web design agency near you is the one that has built a site like yours, shows you live examples, and agrees a written scope and price before work starts. Distance matters less than that. A good local web design company can sit in your city or three provinces away." },
+      { p: "Start with a shortlist of three. Search \"web design agency near me\" on Google Maps, then read the reviews, not just the star rating. Look for reviews that mention delivery dates, communication and what happened after launch." },
+      { p: "Next, open each agency's portfolio and visit the live sites. Check that they load quickly on your phone. If an agency's own site is slow or out of date, take that as a warning." },
+      { p: "Then send all three the same short brief and compare the replies. A useful answer names what is included, what is extra and what you will pay every month. A vague answer is a reason to move on." },
+      { p: "Whether you need a design studio, a development company or a freelancer depends on what you are building. The sections below cover that, what moves the price, and the checks to run before you sign." },
+      { h2: "Agency, studio, firm or freelancer: what local web designers near you actually offer" },
+      { p: "These words get used loosely. A \"web design studio near me\", a \"web design firm near me\" and a \"website designing company\" can be the same two-person team, so judge the people, not the label. What matters is who does the work, and who answers the phone when something breaks." },
+      { ul: [
+        "**Freelancer:** one person who designs, builds and often maintains your site. Many web page designers near you work this way. Usually the lowest price and the most direct contact. The risk is that your site depends on one person's availability.",
+        "**Studio:** a small team, typically a designer, a developer and someone handling projects. A good fit for most small businesses that want a custom look without a big-company process.",
+        "**Agency or firm:** larger teams with separate roles for design, development, copywriting and search. Useful for complex projects. Often more than a small business needs.",
+        "**Website builder service:** someone who sets up a template platform for you. Quick, but you get less control over the result.",
+      ] },
+      { p: "Local does not guarantee better. A designer in your city can still be slow, and one in another province can be excellent. The upside of nearby is easy meetings and some knowledge of your market." },
+      { p: "For a closer comparison of the options, see our guide to [website designers for small business near you](/articles/website-designers-for-small-business-near-me/)." },
+      { h2: "Web design vs web development: which kind of company near you do you need?" },
+      { p: "Most small businesses need both, and most local companies offer both. The labels still matter, because they tell you what a quote does and does not cover." },
+      { ul: [
+        "**Web design:** how the site looks and how a visitor moves through it. Layout, colours, images, page structure and the wording on each page.",
+        "**Web development:** how the site works behind the scenes. Forms, bookings, online payments, speed, security and connections to other software.",
+      ] },
+      { p: "A web design and development agency covers both under one roof. That is usually the simplest route if you want a single person to call." },
+      { h3: "Which one are you shopping for?" },
+      { p: "If you need a brochure site with a contact form, a designer who builds on WordPress or a similar platform is enough. You are paying for a good-looking, clear site, not for custom code." },
+      { p: "If you need a shop, a booking system, a members area or software that talks to your accounting tool, you need development skills. Searching \"web development agency near me\" or \"website development agency near me\" finds these companies faster than a design search. Judge the best web development company near you by working systems it has built. Ask who writes that code, and whether it is the same person who designed the pages." },
+      { p: "The [comparison of custom-coded and WordPress sites](/guides/custom-coded-vs-wordpress-website/) shows how that choice changes speed, upkeep and cost." },
+      { p: "Whichever you need, ask the company to say in writing which parts it designs, which parts it builds, and which parts it leaves to you." },
+      { h2: "What a local website design agency usually costs in South Africa" },
+      { p: "There is no standard price. Two agencies can quote for the same site and land far apart, and both can be honest. What matters is what each quote includes." },
+      { p: "Several things move the price up or down:" },
+      { ul: [
+        "**Number of pages:** a five-page brochure site costs less than a site with dozens of pages and a booking system.",
+        "**Custom design or template:** a bespoke layout takes more design hours than a customised template.",
+        "**Features:** online payments, bookings, member logins and quote forms all add development time.",
+        "**Content:** if the agency writes the copy and sources photos, expect that on the quote. If you supply it, it should come off.",
+        "**Who does the work:** a solo freelancer usually carries less overhead than a firm with a studio and a project manager.",
+      ] },
+      { p: "Ask every supplier for a written quote that separates the once-off build from the monthly costs. Hosting, maintenance and edits are often where quotes quietly differ. The checklist in the next section covers what to ask." },
+      { p: "Then compare like with like. A cheap quote that leaves out hosting, email or mobile design is not cheaper. For real South African ranges, see [what a website costs in South Africa](/guides/how-much-does-a-website-cost-in-south-africa/)." },
+      { h2: "How to check a web design company before you sign anything" },
+      { p: "A good pitch tells you little. A few checks tell you a lot, and most take under an hour." },
+      { ul: [
+        "**Live examples:** Open their past sites on your phone. Check that they load quickly and that the contact details work. Ask which ones they built themselves.",
+        "**References:** Ask for two recent clients you can phone. Ask those clients what happened when something broke after launch.",
+        "**Company details:** A registered business should be able to give you a CIPC registration number. A freelancer should at least have a proper invoice and a physical address.",
+        "**Written scope:** The quote should list pages, features, revisions and a delivery date. If it does not, you cannot hold anyone to it.",
+        "**Ownership:** Confirm in writing that the domain is registered in your name and that you get the site files and logins if you leave.",
+        "**Ongoing care:** Ask who handles hosting, updates and backups, and what that costs. Our guide to [what hosting and maintenance include](/guides/whats-included-in-website-hosting-and-maintenance/) gives you a checklist.",
+      ] },
+      { p: "Watch for pressure to sign today, vague answers about who owns the site, and a refusal to name past clients. Any one of those is reason enough to walk away." },
+      { h2: "Choosing with confidence" },
+      { p: "You now have what you need to cut a crowded list down to a sensible one. Judge providers by their past work and their written terms, not by their label or their postcode. Be clear about whether your project needs design, development or both. Treat any quote that hides its monthly costs as unfinished." },
+      { p: "All Done Sites builds and maintains small business websites for South African owners, and that includes the hosting and upkeep after launch. If you would rather have it handled than manage a shortlist yourself, contact All Done Sites with a few lines about your business and the pages you need." },
+    ],
+    faqs: [
+      {
+        q: "Does the best web design agency have to be near me?",
+        a: "No. Nearby makes meetings easier and gives some knowledge of your market. Relevant past work, honest references and a clear written scope matter more.",
+      },
+      {
+        q: "What is the difference between a web design studio and a web design firm?",
+        a: "Often very little. Both words are used loosely, and either can be a two-person team. Ask who will actually do your work rather than relying on the label.",
+      },
+      {
+        q: "Do I need a web design company or a web development company?",
+        a: "Design covers how the site looks and flows. Development covers how it works, such as payments, bookings and speed. Most small businesses need both, and most local companies offer both.",
+      },
+      {
+        q: "Why do web design quotes differ so much?",
+        a: "Page count, custom design versus a template, features, who writes the content and who does the work all change the price. Monthly hosting and maintenance are also easy to leave out of a quote.",
+      },
+      {
+        q: "What should I check before signing with a web design company?",
+        a: "Open their live sites on your phone and phone two recent clients. Ask a registered company for its CIPC registration number. Get a written scope, and confirmation that the domain will be in your name.",
+      },
+    ],
+  },
 ];
 
 export function getArticle(slug: string | undefined): Article | undefined {
