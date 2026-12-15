@@ -322,7 +322,7 @@ export const articles: Article[] = [
     intro:
       "A basic small-business website in South Africa costs **R5,590** to **R15,000** once-off for a template build, and a fully custom site runs from **R16,900** upward. That is the number most people search for, but it is only the starting figure. What you actually pay depends on whether you want a brochure site or an online shop. It also depends on what a quote bundles in beyond the design, and on what hosting and maintenance add every month after launch. This article walks through each of those, band by band, so you know what a fair quote looks like before you ask for one.",
     publishedAt: "2026-10-02",
-    updatedAt: "2026-11-22",
+    updatedAt: "2026-12-15",
     author: {
       name: "Jonathan Avis",
       url: "https://www.linkedin.com/in/jonathan-avis-0503a6201/",
@@ -335,7 +335,7 @@ export const articles: Article[] = [
       { p: "These are hedged, real-world ranges. Where your site lands depends on how many pages you need, whether you are selling products, and how much of the design and copy you can supply yourself. The breakdown below covers build cost by site type, what a typical quote actually includes, ongoing monthly costs, and whether your city changes the price at all." },
       { h2: "Website design cost by type of site, from basic to online shop" },
       { p: "The template and custom bands above are the starting point for a brochure site. Beyond that, the type of site changes the number a lot." },
-      { p: "An online shop costs more than a brochure site, because it has to handle products, a cart and a payment gateway. Expect roughly **R7,580** to **R20,000** once-off for a standard South African online shop. Budget or DIY-tier suppliers advertise startup stores from around **R4,500**, below the standard band and not comparable to a built store. A large catalogue with custom features can run to **R80,000** or beyond." },
+      { p: "An online shop costs more than a brochure site, because it has to handle products, a cart and a payment gateway. Expect roughly **R20,000** to **R80,000** once-off for most South African online shops, depending mainly on how many products you sell. Some suppliers advertise basic starter stores from around **R4,500**, but those are not comparable to a store built for you. A large catalogue with custom features can go past **R80,000**. Our breakdown of [what an ecommerce website costs](/articles/how-much-should-an-ecommerce-website-cost-in-south-africa/) sets it out by shop size." },
       { p: "A wedding website is the other end of the scale. It is usually a single page with your date, venue and an RSVP form, so a paid build sits at or below the bottom of the template band, around **R5,590** or less. Plenty of couples skip a designer entirely and use a free DIY builder, which is a reasonable choice for a site that only has to work for a few months." },
       { p: "At the top end, a fully custom web application is built from scratch rather than assembled from a template, and those are commonly quoted well into six figures. That is a different product to a small-business brochure or shop site, and most local businesses do not need one." },
       { p: "Instead of a once-off fee, a [monthly plan](/guides/monthly-vs-upfront-website-cost/) spreads the build over the subscription, so the build, hosting and upkeep arrive as one payment. The tiers are set out in the monthly costs section below." },
@@ -360,7 +360,7 @@ export const articles: Article[] = [
       } },
       { h2: "Does location change the price? Cape Town, Johannesburg and Durban compared" },
       { p: "No. Most South African web designers and agencies work remotely and quote the same price whether you are in Cape Town, Johannesburg, Durban, or a small town in between. The template and custom bands above hold wherever you are based. Hosting and a .co.za domain are not local services either, so those costs do not shift by city." },
-      { p: "What can change is who you end up talking to. Cape Town and Johannesburg have more agencies to choose from, which makes it easier to get several quotes and compare them properly. Smaller centres sometimes have fewer local options, but that pushes you toward remote designers, not toward higher prices." },
+      { p: "What can change is who you end up talking to. Cape Town and Johannesburg have more [web design agencies to choose from](/articles/best-web-design-companies-in-south-africa/), which makes it easier to get several quotes and compare them properly. Smaller centres sometimes have fewer local options, but that pushes you toward remote designers, not toward higher prices." },
       { p: "The one place location genuinely matters is if you want in-person meetings. An agency in your own city can visit your business, which suits some owners better than a video call. That is a preference, not a cost difference: paying more for a local firm buys convenience, not a better website." },
       { h2: "How to compare quotes and keep the cost of creating a website down" },
       { p: "Ask every designer for the same brief so the quotes are actually comparable: pages needed, whether you are supplying copy and images, and what happens after launch. A quote that leaves out hosting or maintenance looks cheaper than one that includes it, not better." },
@@ -385,7 +385,7 @@ export const articles: Article[] = [
       },
       {
         q: "How much does an online shop cost in South Africa?",
-        a: "A standard South African online store costs roughly **R7,580** to **R20,000** once-off, and large custom catalogues run to **R80,000** or beyond. Cheaper DIY-tier startup stores are advertised below that band, but they are not comparable to a built store.",
+        a: "Most South African online stores cost roughly **R20,000** to **R80,000** once-off, and large custom catalogues can go beyond that. Basic starter stores are advertised from around **R4,500**, but they are not comparable to a store built for you.",
       },
       {
         q: "What does a website cost per month in South Africa?",
