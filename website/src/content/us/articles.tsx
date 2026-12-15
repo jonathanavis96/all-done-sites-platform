@@ -25,7 +25,7 @@ export const articles: Article[] = [
     title: "AI Search Optimization Near Me",
     metaTitle: "AI Search Optimization Near Me | All Done Sites",
     description:
-      "AI search optimization near me explained: what local providers do, how it differs from local SEO, what it costs and when to do it yourself.",
+      "AI search optimization near me explained: what local providers do, how it differs from local SEO, what affects the price and when to do it yourself.",
     summary:
       "What AI search optimization means for a local business, how it differs from local SEO, what a provider should do, what it costs and when to do it yourself.",
     category: "Getting started",
@@ -33,7 +33,7 @@ export const articles: Article[] = [
     intro:
       "Searching for AI search optimization near me usually means one thing. You want to know whether a local provider can get your business recommended by tools like ChatGPT, and whether it is worth paying for.",
     publishedAt: "2026-12-07",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-15",
     author: {
       name: "Jonathan Avis",
       url: "https://www.linkedin.com/in/jonathan-avis-0503a6201/",
@@ -109,10 +109,10 @@ export const articles: Article[] = [
         "**Honest timing:** a provider who promises to get you recommended by next month is guessing.",
         "**Ownership:** your accounts, your site and your content stay yours if you leave.",
       ] },
-      { p: "Get the same brief quoted by two or three providers, then compare the scopes line by line. Before you do, our guide to [what AI search optimization specialists charge and what to check before hiring one](/articles/ai-search-optimisation-services-and-specialists/) is worth a read. If you have no website yet, [getting a website for your small business](/guides/how-to-get-a-website-for-your-small-business/) comes first." },
+      { p: "Get the same brief quoted by two or three providers, then compare the scopes line by line. Before you do, our guide to [how AI search optimization specialists charge and what to check before hiring one](/articles/ai-search-optimisation-services-and-specialists/) is worth a read. If you have no website yet, that comes first." },
       { h2: "Where this leaves you" },
       { p: "Getting named by AI tools rests on ordinary groundwork: accurate listings, clear pages and genuine reviews. A provider can speed that up. If you have one location and a little time each month, you may not need one at all." },
-      { p: "Either way, the website is the part everything else points back to. All Done Sites builds and maintains small business websites, so if yours needs building or fixing before any of this will work, ask us about it. Just send us a short description of your business and the services you offer." },
+      { p: "Either way, the website is the part everything else points back to, so it helps to know [what local web design agencies offer and what to check before signing](/us/articles/web-design-agencies-near-me/). All Done Sites builds and maintains small business websites, so if yours needs building or fixing before any of this will work, ask us about it. Just send us a short description of your business and the services you offer." },
     ],
     faqs: [
       {
