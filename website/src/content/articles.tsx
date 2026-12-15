@@ -707,7 +707,7 @@ export const articles: Article[] = [
     intro:
       "The best website design for a small business is a simple, fast site that says what you do, where you work and how to reach you. This article is for South African small business owners who want a site that brings in enquiries, without overpaying or getting locked in.",
     publishedAt: "2026-11-20",
-    updatedAt: "2026-11-20",
+    updatedAt: "2026-12-15",
     author: {
       name: "Jonathan Avis",
       url: "https://www.linkedin.com/in/jonathan-avis-0503a6201/",
@@ -719,7 +719,7 @@ export const articles: Article[] = [
       { p: "Most owners choose between three routes:" },
       { ul: [
         "**Website builder:** Squarespace's Basic plan starts at R300 a month, and suits you if you are happy to build and update the site yourself.",
-        "**Freelancer or studio:** a professionally designed five-page brochure site typically costs R5,590 to R15,000 once-off.",
+        "**Freelancer or studio:** a professionally designed five-page brochure site typically costs R5,500 to R16,000 once-off.",
         "**Monthly plan:** our Launch plan is R799 a month and bundles the build, hosting and upkeep.",
       ] },
       { p: "Which one is best depends on your time, your budget and how much you want to manage. Treat these figures as a rough guide, not a quote." },
@@ -768,9 +768,9 @@ export const articles: Article[] = [
       { h2: "What a small business website costs in South Africa" },
       { p: "The build price is only part of the bill. Quotes often leave out the running costs. As a rough guide, these are typical South African figures." },
       { ul: [
-        "**Hosting:** R100 to R800 a month, depending on whether it is cheap shared hosting or managed WordPress hosting.",
+        "**Hosting:** R60 to R600 a month, depending on whether it is cheap shared hosting or managed WordPress hosting.",
         "**Domain:** a .co.za renewal typically costs R99 to R180 a year, depending on the registrar.",
-        "**Maintenance:** R500 to R1,500 a month covers updates, backups and uptime checks. Agency retainers can run higher.",
+        "**Maintenance:** R450 to R3,000 a month covers updates, backups and uptime checks. Agency retainers can run higher.",
       ] },
       { p: "Add these up before you compare quotes. A cheap build with separate hosting and maintenance bills can cost more over time than a monthly plan. For a fuller breakdown of the running costs, see [what is included in website hosting and maintenance](/guides/whats-included-in-website-hosting-and-maintenance/)." },
       { h2: "Which route should you take?" },
@@ -785,7 +785,7 @@ export const articles: Article[] = [
       },
       {
         q: "How much does a small business website cost?",
-        a: "It depends on the route. Squarespace's Basic plan starts at R300 a month, a freelancer or studio typically charges R5,590 to R15,000 once-off for a five-page brochure site, and our Launch plan is R799 a month.",
+        a: "It depends on the route. Squarespace's Basic plan starts at R300 a month, a freelancer or studio typically charges R5,500 to R16,000 once-off for a five-page brochure site, and our Launch plan is R799 a month.",
       },
       {
         q: "Are website builders good enough for a small business?",
