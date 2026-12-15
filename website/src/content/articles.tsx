@@ -195,7 +195,7 @@ export const articles: Article[] = [
       { h3: "Shopify" },
       { p: "Plans start in the region of a few hundred rand a month for the entry tier and climb to roughly two thousand once you need extra staff logins or better reporting — check current pricing, which changes and is often discounted for a first term. Shopify doesn't process its own payments in South Africa. Every sale carries a card fee from PayFast, Yoco or Peach Payments, plus a small extra transaction charge from Shopify itself. Apps for stock sync, reviews or loyalty programmes each add their own subscription on top of the plan fee." },
       { h3: "WooCommerce" },
-      { p: "WooCommerce itself is free. It's a plugin that turns a WordPress site into a store. The cost shifts to hosting (R100–R800 a month, with the plans that hold up at checkout towards the top), an SSL certificate, usually bundled with hosting, and whichever premium plugins you need for shipping rules, stock management or backups. It's typically the cheapest to run month to month. But WordPress, WooCommerce and every plugin need regular updates. That's either your own time or a maintenance retainer, and skipping it is how sites break at the worst moment." },
+      { p: "WooCommerce itself is free. It's a plugin that turns a WordPress site into a store. The cost shifts to hosting (R60–R600 a month, with the plans that hold up at checkout towards the top), an SSL certificate, usually bundled with hosting, and whichever premium plugins you need for shipping rules, stock management or backups. It's typically the cheapest to run month to month. But WordPress, WooCommerce and every plugin need regular updates. That's either your own time or a maintenance retainer, and skipping it is how sites break at the worst moment." },
       { h3: "Wix" },
       { p: "Wix Business plans start in the region of a few hundred rand a month and include hosting, so there's no separate hosting invoice to track. It's the simplest of the three to run day-to-day. Product limits and design flexibility are tighter than Shopify or WooCommerce. Fine for a small, stable catalogue; restrictive once you're past a few hundred products or need checkout logic the platform doesn't offer out of the box." },
       { ul: [
@@ -220,7 +220,7 @@ export const articles: Article[] = [
       { p: "Add it up and a modest store often carries:" },
       { ul: [
         "Payment gateway fees: roughly 3% to 4% of turnover, plus a small fixed amount per sale",
-        "Platform or hosting fee: from about R100 a month upward, covered in the platform comparison above",
+        "Platform or hosting fee: from about R60 a month upward, covered in the platform comparison above",
         "Apps and integrations: a few hundred to a couple of thousand rand a month",
         "Backups and security: included on Shopify/Wix, a small extra monthly charge on WooCommerce if not bundled with hosting",
         "Content and small edits: nothing but your time if you do it yourself, up to R2,000 a month on retainer",
