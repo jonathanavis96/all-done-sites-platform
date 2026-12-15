@@ -832,7 +832,7 @@ export const articles: Article[] = [
         "**Local detail:** your town, your service area and your trading hours.",
         "**Mobile speed:** most visitors will find you on a phone.",
       ] },
-      { p: "A brochure site of about five pages covers this for most trades. In South Africa, published estimates for a professionally designed five-page site run from R5,590 to R15,000 once-off. Cheaper builders exist, and the section on Wix, Squarespace, WordPress or custom-coded sites compares them." },
+      { p: "A brochure site of about five pages covers this for most trades. In South Africa, published estimates for a professionally designed five-page site run from R5,500 to R16,000 once-off. Cheaper builders exist, and the section on Wix, Squarespace, WordPress or custom-coded sites compares them." },
       { p: "The niche sections below change the emphasis, not the basics. A consultant needs a booking link. A shop needs stock and payments." },
       { p: "Starting from nothing? Our [step-by-step guide to getting a website for your small business](/guides/how-to-get-a-website-for-your-small-business/) sets out the order of work." },
       { h2: "Consulting and home businesses: a simple site that books calls" },
@@ -888,7 +888,7 @@ export const articles: Article[] = [
         "**WordPress:** more flexible, and better if you plan to blog a lot. It needs hosting, updates and security checks, so someone has to look after it.",
         "**Custom-coded:** built around your business, usually lighter and faster than a plugin-heavy site, with fewer moving parts to patch. Someone still has to build and look after it. Our comparison of [custom-coded versus WordPress for small businesses](/guides/custom-coded-vs-wordpress-website/) goes through speed, security, upkeep and cost.",
       ] },
-      { p: "If you would rather have a designer do it, published estimates for a professionally designed five-page site run from R5,590 to R15,000 once-off. An online shop costs more, and the sums change again if you pay monthly instead. Our look at [monthly versus upfront website pricing](/guides/monthly-vs-upfront-website-cost/) covers both." },
+      { p: "If you would rather have a designer do it, published estimates for a professionally designed five-page site run from R5,500 to R16,000 once-off. An online shop costs more, and the sums change again if you pay monthly instead. Our look at [monthly versus upfront website pricing](/guides/monthly-vs-upfront-website-cost/) covers both." },
       { p: "For reference, All Done Sites' Launch plan is R799 a month. That is a managed option, not a builder you run yourself." },
       { p: "Start with the cheapest option that does the job. Move up only when you outgrow it." },
       { h2: "Where to go from here" },
@@ -911,7 +911,7 @@ export const articles: Article[] = [
       },
       {
         q: "How much does a professionally designed small business site cost?",
-        a: "Published estimates for a five-page site in South Africa run from R5,590 to R15,000 once-off. Online shops cost more, and hosting and upkeep are extra.",
+        a: "Published estimates for a five-page site in South Africa run from R5,500 to R16,000 once-off. Online shops cost more, and hosting and upkeep are extra.",
       },
       {
         q: "Is a Facebook page enough?",
