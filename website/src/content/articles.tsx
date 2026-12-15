@@ -127,7 +127,7 @@ export const articles: Article[] = [
     title: "How Much Should an Ecommerce Website Cost in South Africa?",
     metaTitle: "How Much Should an Ecommerce Website Cost in South Africa?",
     description:
-      "Ecommerce website costs in South Africa run R15,000 to R80,000 to build, plus from about R500 a month to run. See what drives the price and what to skip.",
+      "Ecommerce website costs in South Africa run R20,000 to R80,000 to build, plus from about R500 a month to run. See what drives the price and what to skip.",
     summary:
       "What ecommerce sites actually cost to build and run in South Africa, by shop size, platform, and the monthly fees quotes often leave out.",
     category: "Pricing",
@@ -135,7 +135,7 @@ export const articles: Article[] = [
     intro:
       "The price on an ecommerce quote and what the store costs you in its first year are rarely the same number. The monthly running cost is the part most quotes leave off, and it's often the difference between a build that looks cheap and a first year that isn't.",
     publishedAt: "2026-09-29",
-    updatedAt: "2026-11-22",
+    updatedAt: "2026-12-15",
     author: {
       name: "Jonathan Avis",
       url: "https://www.linkedin.com/in/jonathan-avis-0503a6201/",
@@ -143,12 +143,13 @@ export const articles: Article[] = [
     blocks: [
       { p: "This article breaks down what actually drives the price of an e commerce website in South Africa: how big your catalogue is, which platform you choose between Shopify, WooCommerce and Wix, and which costs only show up once the store is live. It also covers what you can safely skip on a first build. And it covers how to read a quote, so you know what you're actually paying for before you sign. If you've been asking how much should an ecommerce website cost for a shop your size, the next section starts there." },
       { h2: "What an Ecommerce Website Costs in South Africa: The Short Answer" },
-      { p: "A working ecommerce site in South Africa costs anything from nothing upfront (DIY on a platform's own template, where you still pay the monthly plan fee) to well into six figures for a custom build with integrations. Most small shops land somewhere between R15,000 and R80,000 for the build, then pay from about R500 a month upward all in to keep it running." },
+      { p: "A working ecommerce site in South Africa costs anything from nothing upfront (DIY on a platform's own template, where you still pay the monthly plan fee) to well into six figures for a custom build with integrations. Most small shops land somewhere between R20,000 and R80,000 for the build, then pay from about R500 a month upward all in to keep it running." },
       { p: "The number that matters most is not the build price. It's the total for the first year. Add hosting, a payment gateway, an SSL certificate if it is not bundled with your hosting, and someone to fix things when they break. A R20,000 build is not a R20,000 year: add the monthly running costs and the first-year total is considerably higher. A \"free\" DIY store on a paid plan can land closer to that total than you'd expect once you count transaction fees." },
       { p: "Here's roughly what each route costs to get live:" },
       { ul: [
         "DIY on Shopify, WooCommerce or Wix, using a template: nothing upfront to about R15,000 (mostly your own time, plus a monthly platform fee)",
-        "Freelancer or small studio, template customised to your brand: R15,000–R60,000",
+        "Basic starter store from a budget supplier: advertised from about R4,500",
+        "Freelancer or small studio, template customised to your brand: R20,000–R60,000",
         "Agency build, custom design and some integration work: R60,000 upward",
         "Custom build with ERP or multi-system stock integrations: R100,000 upward",
       ] },
@@ -156,9 +157,9 @@ export const articles: Article[] = [
       { h2: "How Much Should an Ecommerce Website Cost for a Shop Your Size?" },
       { p: "The number changes with how many products you sell and how much of your process needs to be automated, not with how \"professional\" you want the site to look. These are catalogue-size bands, cutting across the who-builds-it bands in the previous section rather than restating them. A 15-product shop and a 400-product shop are different jobs, even if the design brief sounds similar." },
       { h3: "A small catalogue — under 30 products" },
-      { p: "If you're selling a tight range of your own products, expect somewhere between R15,000 and R20,000 for a proper build on Shopify or WooCommerce. That covers a template-based design fitted to your brand, product uploads, PayFast or Yoco checkout, and basic shipping rules. There's no custom development in this tier — you're paying mostly for setup, content, and getting the payment and courier pieces working together correctly." },
+      { p: "If you're selling a tight range of your own products, budget from about R20,000 for a proper build on Shopify or WooCommerce. That covers a template-based design fitted to your brand, product uploads, PayFast or Yoco checkout, and basic shipping rules. There's no custom development in this tier — you're paying mostly for setup, content, and getting the payment and courier pieces working together correctly." },
       { h3: "A mid-size catalogue — 30 to a few hundred products" },
-      { p: "Once you're past 30 or so products, budget R20,000 to R80,000. The same band applies if you need variants (sizes, colours, bundles), stock syncing, or a courier integration beyond the platform defaults. Most of that extra cost goes into product data work — importing, tagging, and organising a bigger catalogue so customers can filter and find things. Custom theme changes for your brand sit on top of that." },
+      { p: "Once you're past 30 or so products, the price climbs from that R20,000 starting point towards R80,000. The same applies if you need variants (sizes, colours, bundles), stock syncing, or a courier integration beyond the platform defaults. Most of that extra cost goes into product data work — importing, tagging, and organising a bigger catalogue so customers can filter and find things. Custom theme changes for your brand sit on top of that." },
       { h3: "A large or custom catalogue — hundreds of products, or non-standard requirements" },
       { p: "Above that, you're in custom territory: wholesale pricing tiers, multi-warehouse stock, quote-based products, or integration with accounting software like Xero or Sage. These builds run R80,000 upward. Development hours drive that price, not the platform licence. Get a line-item breakdown here — \"custom integration\" on its own tells you nothing about what's being built." },
       { p: "What actually pushes you from one tier to the next:" },
@@ -184,13 +185,13 @@ export const articles: Article[] = [
       { h3: "Third-party apps and integrations" },
       { p: "Stock syncing, loyalty programmes, review widgets, accounting hooks — most of these come from paid apps with their own monthly fee, on top of whatever it costs to wire them into your store. Some of that is a one-off setup charge. The subscription itself keeps running long after the build is finished, which is part of why the monthly costs most quotes leave out matter as much as the build price." },
       { h3: "Who's doing the build" },
-      { p: "A freelancer working alone usually charges less per hour than a studio or agency, but has less capacity and no one to hand off to if they disappear. An agency costs more partly because that price includes project management, a second set of eyes, and often some support after launch. Neither is automatically right. It depends on whether you'd rather save money upfront or have backup if something goes wrong." },
+      { p: "A freelancer working alone usually charges less per hour than [a web design studio or agency](/articles/best-web-design-companies-in-south-africa/), but has less capacity and no one to hand off to if they disappear. An agency costs more partly because that price includes project management, a second set of eyes, and often some support after launch. Neither is automatically right. It depends on whether you'd rather save money upfront or have backup if something goes wrong." },
       { callout: {
         title: "Ask this on every quote",
         body: "is this price for a working store, or for a store plus content plus every integration I asked about? Vague quotes usually mean one of those pieces is missing and will show up as a change order later.",
       } },
       { h2: "Platform Choice: Shopify, WooCommerce and Wix Costs Compared" },
-      { p: "The platform changes what you pay after launch more than what you pay to build. All three can produce a working store in the same R15,000–R20,000 band for a small catalogue — the real difference shows up in the monthly bill. It also shows up in how much of the ongoing work falls on you." },
+      { p: "The platform changes what you pay after launch more than what you pay to build. All three can produce a working store from about the same R20,000 for a small catalogue — the real difference shows up in the monthly bill. It also shows up in how much of the ongoing work falls on you." },
       { h3: "Shopify" },
       { p: "Plans start in the region of a few hundred rand a month for the entry tier and climb to roughly two thousand once you need extra staff logins or better reporting — check current pricing, which changes and is often discounted for a first term. Shopify doesn't process its own payments in South Africa. Every sale carries a card fee from PayFast, Yoco or Peach Payments, plus a small extra transaction charge from Shopify itself. Apps for stock sync, reviews or loyalty programmes each add their own subscription on top of the plan fee." },
       { h3: "WooCommerce" },
@@ -284,7 +285,7 @@ export const articles: Article[] = [
     faqs: [
       {
         q: "How much does an ecommerce website cost in South Africa?",
-        a: "Most small shops pay R15,000 to R80,000 to build the store, then from about R500 a month upward to run it. DIY template builds can start at nothing upfront beyond the platform's own monthly fee, while custom builds with ERP-level integration run from R100,000 upward.",
+        a: "Most small shops pay R20,000 to R80,000 to build the store, then from about R500 a month upward to run it. Basic starter stores are advertised from about R4,500. DIY template builds can start at nothing upfront beyond the platform's own monthly fee, while custom builds with ERP-level integration run from R100,000 upward.",
       },
       {
         q: "What should I budget for after the site is live?",
