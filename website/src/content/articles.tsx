@@ -48,7 +48,7 @@ export const articles: Article[] = [
     description:
       "What an AI search optimisation service does, agency vs specialist vs startup, how providers charge, and what to check before you pay, in any city.",
     summary:
-      "Explains what AI search optimisation providers do, how agencies, specialists and startups differ, what they cost, and what to check before hiring one.",
+      "Explains what AI search optimisation providers do, how agencies, specialists and startups differ, how they charge, and what to check before hiring one.",
     category: "Getting started",
     readMins: 9,
     intro:
