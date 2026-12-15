@@ -46,7 +46,7 @@ export const articles: Article[] = [
     title: "AI Search Optimisation Services and Specialists",
     metaTitle: "AI Search Optimisation Services and Specialists",
     description:
-      "What an AI search optimisation service does, agency vs specialist vs startup, what it costs, and what to check before hiring, in any city, before you pay.",
+      "What an AI search optimisation service does, agency vs specialist vs startup, how providers charge, and what to check before you pay, in any city.",
     summary:
       "Explains what AI search optimisation providers do, how agencies, specialists and startups differ, what they cost, and what to check before hiring one.",
     category: "Getting started",
@@ -54,13 +54,16 @@ export const articles: Article[] = [
     intro:
       "Search is not just Google anymore. Customers now ask ChatGPT, Perplexity or an AI Overview for a recommendation before they ever open a search results page. Getting mentioned in that answer takes a different kind of work to ranking a webpage. This article is for a small-business owner working out whether an AI search optimisation provider is worth paying for. It also covers what kind of provider to look for, and how providers charge. Below: agencies, solo specialists and startups, pricing shapes, hiring across cities from Boston to Mumbai, and the questions worth asking a consultant.",
     publishedAt: "2026-08-27",
-    updatedAt: "2026-08-27",
-    author: { name: "Jonathan Avis", url: "https://www.linkedin.com/in/jonathan-avis-0503a6201/" },
+    updatedAt: "2026-12-15",
+    author: {
+      name: "Jonathan Avis",
+      url: "https://www.linkedin.com/in/jonathan-avis-0503a6201/",
+    },
     blocks: [
       { h2: "The short answer: what an AI search optimisation service actually does" },
       { p: "An AI search optimisation service gets your business found when people ask ChatGPT, Google's AI Overviews or Perplexity a question. That is different work to ranking when someone types a keyword into a search box. It covers technical setup, content structure and the off-site signals these tools read to decide who to mention by name." },
       { h3: "The short answer" },
-      { p: "In practice this means writing content that answers real questions directly. It also means structuring your site so AI crawlers can parse it cleanly. And it means building the citations and reviews that AI models treat as proof you exist and are trustworthy. It is not a plug-in or a one-off setting. It is ongoing work, closer to traditional SEO than to paid ads." },
+      { p: "In practice this means writing content that answers real questions directly. It also means structuring your site so AI crawlers can parse it cleanly. And it means building the citations and reviews that AI models treat as proof you exist and are trustworthy. It is not a plug-in or a one-off setting. It is ongoing work, closer to [traditional SEO than to paid ads](/articles/seo-vs-sem-on-page-vs-off-page-in-house-vs-outsourced/)." },
       { p: "Providers selling this service range from one-person specialists to full agencies. Pricing and scope vary a lot between them. Which kind of provider fits you is covered below, and so is what these services cost and what you get for the money." },
       { p: "As a rough guide, treat any provider promising guaranteed rankings in AI answers with suspicion. Nobody controls what a language model says. The honest version of this work improves your odds, it does not fix an outcome. A specialist who says \"it depends\" and explains what it depends on is telling you the truth." },
       { h2: "Agency, specialist or startup: which kind of provider fits you" },
