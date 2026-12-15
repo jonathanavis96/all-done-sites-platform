@@ -1044,7 +1044,7 @@ export const articles: Article[] = [
     intro:
       "WordPress, Wix and Shopify do not charge in the same way, which is why their prices are hard to compare. WordPress asks for a build fee, and a studio-built five-page site typically costs R5,590 to R15,000. Wix and Shopify swap that fee for a monthly plan.",
     publishedAt: "2026-11-27",
-    updatedAt: "2026-11-27",
+    updatedAt: "2026-12-15",
     author: {
       name: "Jonathan Avis",
       url: "https://www.linkedin.com/in/jonathan-avis-0503a6201/",
@@ -1054,7 +1054,7 @@ export const articles: Article[] = [
       { p: "It is written for small business owners who want a realistic budget before they speak to anyone." },
       { h2: "The short answer" },
       { p: "A studio-built five-page site in South Africa, such as a small WordPress brochure site, typically costs between R5,590 and R15,000 once-off. A template-based design sits at the low end. More customisation pushes you toward the top." },
-      { p: "An online store costs more. Published estimates for a full store run from R7,580 to R20,000, and the price scales with catalogue size and custom features." },
+      { p: "An online store costs more. Published estimates for most stores run from R20,000 to R80,000, and the price scales with catalogue size and custom features." },
       { p: "Then there is the running cost. Budget for hosting at R100 to R800 a month on top of the build. WordPress itself is free software, so you pay for the work and the hosting around it." },
       { p: "Wix and Shopify flip that model. You skip most of the build fee and pay a monthly plan instead, usually billed in dollars. Each one is covered under its own heading below." },
       { p: "These are hedged ranges, so treat them as a guide, not a quote. For the wider picture, see our guide to [what a website costs in South Africa](/guides/how-much-does-a-website-cost-in-south-africa/)." },
@@ -1087,7 +1087,7 @@ export const articles: Article[] = [
         "**Transaction fees:** these depend on which payment gateway you use. Check whether Shopify's own payments are available for South Africa, because third-party gateways can add a fee on each sale.",
         "**Theme:** the free themes work for many stores. A paid theme is a once-off cost.",
       ] },
-      { p: "Compare that with a store on WordPress. Published estimates for a full store run from R7,580 to R20,000 once-off, plus hosting at R100 to R800 a month." },
+      { p: "Compare that with a store on WordPress. Published estimates for most stores run from R20,000 to R80,000 once-off, plus hosting at R100 to R800 a month." },
       { p: "Shopify is cheaper to start and simpler to run. The bill grows with every app you add, and it never stops. For a larger catalogue, [our guide to monthly vs upfront website cost](/guides/monthly-vs-upfront-website-cost/) shows how that adds up." },
       { h2: "WordPress vs Wix vs Shopify by criterion: build cost, running cost, ownership and growth" },
       { p: "Each platform wins on a different criterion. Here is how they line up." },
@@ -1095,7 +1095,7 @@ export const articles: Article[] = [
         "**Build cost:** WordPress asks for the most upfront, because a studio-built five-page site typically costs R5,590 to R15,000 once-off. Wix and Shopify let you build it yourself, so your own hours (and, on Shopify, any paid theme) are the price.",
         "**Running cost:** WordPress adds hosting at R100 to R800 a month. Wix and Shopify bundle hosting into a monthly plan, and Shopify adds apps and transaction fees on top.",
         "**Ownership:** A WordPress site can move to another host with its content intact. Wix and Shopify keep you on their platform, so leaving usually means a rebuild.",
-        "**Growth:** Shopify suits a store that keeps adding products. WordPress with an online shop plugin also works, and published estimates for a full online store run from R7,580 to R20,000 once-off. Wix is happiest as a small brochure site.",
+        "**Growth:** Shopify suits a store that keeps adding products. WordPress with an online shop plugin also works, and published estimates for most online stores run from R20,000 to R80,000 once-off. Wix is happiest as a small brochure site.",
       ] },
       { p: "Pick Shopify for a store you want running quickly, Wix for a simple site you will edit yourself, and WordPress when you want to own the result. If you are weighing a fully bespoke build, the [custom-coded vs WordPress comparison](/guides/custom-coded-vs-wordpress-website/) covers that step." },
       { h2: "WordPress custom website cost: when a custom build is worth paying for" },
@@ -1126,7 +1126,7 @@ export const articles: Article[] = [
       },
       {
         q: "Is a Shopify store cheaper than a WordPress store?",
-        a: "Shopify is cheaper to start, but its plans are priced in US dollars and apps add to the monthly bill. Published estimates for a full online store run from R7,580 to R20,000 once-off, plus hosting.",
+        a: "Shopify is cheaper to start, but its plans are priced in US dollars and apps add to the monthly bill. Published estimates for most online stores run from R20,000 to R80,000 once-off, plus hosting.",
       },
       {
         q: "Can I move my site away from Wix or Shopify later?",
