@@ -1151,7 +1151,7 @@ export const articles: Article[] = [
     intro:
       "Looking for the best web design company in South Africa? The honest answer is that it depends on what you are building and what you can spend. Rankings rarely tell you that.",
     publishedAt: "2026-12-02",
-    updatedAt: "2026-12-02",
+    updatedAt: "2026-12-15",
     author: {
       name: "Jonathan Avis",
       url: "https://www.linkedin.com/in/jonathan-avis-0503a6201/",
@@ -1201,14 +1201,14 @@ export const articles: Article[] = [
       { h2: "What the best website design in South Africa costs in rands" },
       { p: "Price follows the kind of site you need, not the badge on the agency. These published figures are a guide, not a quote." },
       { ul: [
-        "**Brochure site:** New Perspective Design publishes R5,590 to R15,000 for a 5-page site, with the lower end covering a template-based design. That is a useful benchmark when you compare quotes.",
-        "**Large or enterprise site:** the same agency lists R16,900 to R40,000 for big multi-page builds with advanced SEO and custom integrations.",
+        "**Brochure site:** New Perspective Design publishes R5,500 to R16,000 for a custom site of 5 to 10 pages, and R2,000 to R5,000 for a template build. That is a useful benchmark when you compare quotes.",
+        "**Large or enterprise site:** the same agency lists R80,000 to R200,000 for a corporate site.",
         "**Custom web application:** Naveck Technologies publishes R100,000 to R450,000.",
         "**Online store:** iNetAxis Marketing publishes store packages from R4,500 for a basic startup store to R80,000.",
         "**Subscription:** All Done Sites' plans start at R799 a month and cover the build, hosting and upkeep.",
       ] },
-      { p: "The build price is only part of the bill. A .co.za domain renews from R99 a year, and hosting runs R100 to R800 a month, both per New Perspective Design. Other registrars charge about the same (HOSTAFRICA renews a .co.za at R109 a year). Upkeep comes on top." },
-      { p: "New Perspective Design lists small business site management at R500 to R1,500 a month. Naveck Technologies says agencies charge R2,000 to R12,000 a month for maintenance retainers. That gap is wide, so ask what each retainer actually covers." },
+      { p: "The build price is only part of the bill. A .co.za domain renews from R99 a year, and hosting runs R60 to R600 a month, both per New Perspective Design. Other registrars charge a little more (HOSTAFRICA renews a .co.za at R129 a year). Upkeep comes on top." },
+      { p: "New Perspective Design lists website maintenance at R450 to R3,000 a month. Naveck Technologies says agencies charge R2,000 to R12,000 a month for maintenance retainers. Those two ranges overlap, but the cheapest and dearest are far apart, so ask what each retainer actually covers." },
       { p: "A cheap build with no upkeep can cost you more over time. Our guide to [how much a website costs in South Africa](/guides/how-much-does-a-website-cost-in-south-africa/) adds up the ongoing costs people forget." },
       { h2: "How to check the best web developers in South Africa before you sign" },
       { p: "A polished portfolio proves little. Anyone can show screenshots, so check what sits behind them." },
@@ -1245,7 +1245,7 @@ export const articles: Article[] = [
       },
       {
         q: "How much does a 5-page website cost in South Africa?",
-        a: "New Perspective Design publishes R5,590 to R15,000 for a 5-page site. Treat that as a benchmark when you compare quotes, not as a fixed price.",
+        a: "New Perspective Design publishes R5,500 to R16,000 for a custom site of 5 to 10 pages, and R2,000 to R5,000 for a template build. Treat those as benchmarks when you compare quotes, not as fixed prices.",
       },
       {
         q: "Do I have to pay a large upfront fee for a website?",
