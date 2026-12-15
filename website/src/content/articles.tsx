@@ -814,7 +814,7 @@ export const articles: Article[] = [
     intro:
       "You run a small business and you want a website that earns its keep. The right one depends on what you sell, so this guide goes trade by trade.",
     publishedAt: "2026-11-20",
-    updatedAt: "2026-11-20",
+    updatedAt: "2026-12-15",
     author: {
       name: "Jonathan Avis",
       url: "https://www.linkedin.com/in/jonathan-avis-0503a6201/",
@@ -878,7 +878,7 @@ export const articles: Article[] = [
         "**Stock:** the site should stop selling what you no longer have.",
       ] },
       { p: "Start small. A short product list that loads fast beats a huge catalogue that confuses people." },
-      { p: "Cost depends on the platform and how much you need built. One published estimate puts an ecommerce site in South Africa at R7,580 to R20,000 once-off. Hosting, payment fees and upkeep come on top." },
+      { p: "Cost depends on the platform and how much you need built. Published estimates put most ecommerce sites in South Africa at R20,000 to R80,000 once-off. Hosting, payment fees and upkeep come on top." },
       { p: "Some owners prefer a monthly fee to a large upfront bill. The next section touches on both, and links to a fuller comparison." },
       { p: "If you only sell a handful of items, a simple site with a payment link can do for now. Move to a full shop when orders start to take up your evenings." },
       { h2: "Wix, Squarespace, WordPress or custom-coded: which to choose and what it costs" },
