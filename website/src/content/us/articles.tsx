@@ -27,7 +27,7 @@ export const articles: Article[] = [
     description:
       "AI search optimization near me explained: what local providers do, how it differs from local SEO, what affects the price and when to do it yourself.",
     summary:
-      "What AI search optimization means for a local business, how it differs from local SEO, what a provider should do, what it costs and when to do it yourself.",
+      "What AI search optimization means for a local business, how it differs from local SEO, what a provider should do, what affects the price and when to do it yourself.",
     category: "Getting started",
     readMins: 8,
     intro:
