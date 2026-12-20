@@ -588,7 +588,7 @@ export const articles: Article[] = [
     intro:
       "Search jargon comes in pairs, and the pairs sound alike. SEO or SEM? On-page or off-page? Do it yourself or hire someone?",
     publishedAt: "2026-11-20",
-    updatedAt: "2026-11-20",
+    updatedAt: "2026-12-20",
     author: {
       name: "Jonathan Avis",
       url: "https://www.linkedin.com/in/jonathan-avis-0503a6201/",
@@ -653,7 +653,7 @@ export const articles: Article[] = [
       { p: "Be wary of anyone who guarantees a number one ranking. Nobody controls Google, and a promise like that is a warning sign." },
       { h2: "Which should a small business start with?" },
       { p: "Start with SEO basics. They cost you time rather than ad spend, and the results can keep bringing visitors long after the work is done, with regular upkeep. Add paid search (SEM) only when you need enquiries faster than organic traffic can deliver them." },
-      { p: "Before either, check that your site is worth sending people to. Ads and rankings both lead to the same place, and a slow or confusing site wastes the visit. If you are still setting up, our guide on [how to get a website for your small business](/guides/how-to-get-a-website-for-your-small-business/) covers the order to do things in." },
+      { p: "Before either, check that your site is worth sending people to and has [what a small business website needs for your kind of business](/articles/best-websites-for-niche-small-businesses/). Ads and rankings both lead to the same place, and a slow or confusing site wastes the visit. If you are still setting up, our guide on [how to get a website for your small business](/guides/how-to-get-a-website-for-your-small-business/) covers the order to do things in." },
       { p: "A sensible order looks like this:" },
       { ol: [
         "**Fix the on-page basics:** clear page titles, one topic per page, your suburb or city named where it applies.",
